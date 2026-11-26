@@ -108,7 +108,7 @@ class TritonRemoteModel:
         logging.debug(f"Input data shape: {input0_data_np.shape}")
 
         # Initialize the data
-        inputs[0].set_data_from_numpy(input0_data_np, binary_data=False)
+        inputs[0].set_data_from_numpy(input0_data_np, binary_data=True)
 
         output_name = self._model_config.output[0].name
         outputs.append(httpclient.InferRequestedOutput(output_name, binary_data=True))
